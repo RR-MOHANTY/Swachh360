@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Swachh360</title>
+    <meta name="description" content="Swachh360 user dashboard – manage pickups, scrap sales, rewards, and track your eco impact.">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS Files -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/hero.css">
+    <link rel="stylesheet" href="../css/services.css">
+    <link rel="stylesheet" href="../css/marketplace.css">
+    <link rel="stylesheet" href="../css/locator.css">
+    <link rel="stylesheet" href="../css/rewards.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <!-- ==================== TOP HEADER BAR ==================== -->
+    <header class="dashboard-topbar">
+        <a href="../index.html" class="logo" style="text-decoration: none; color: var(--dark-green); font-weight: 700; font-size: 1.3rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i class="fas fa-recycle" style="color: var(--primary-green); font-size: 1.8rem;"></i> Swachh360
+        </a>
+        <div style="display: flex; align-items: center; gap: 1.5rem;">
+            <i class="fas fa-bell" style="color: var(--text-muted); font-size: 1.2rem;"></i>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <img src="../assets/images/user-placeholder.jpg" alt="User" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover;">
+                <span style="font-weight: 600;">Rahul Sharma</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== DASHBOARD LAYOUT ==================== -->
+    <div class="dashboard-layout" style="display: flex; min-height: calc(100vh - 60px);">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="dashboard.html" class="active"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                    <li><a href="pickup.html"><i class="fas fa-truck"></i> Pickup Requests</a></li>
+                    <li><a href="sell-scrap.html"><i class="fas fa-coins"></i> Sell Scrap</a></li>
+                    <li><a href="marketplace.html"><i class="fas fa-store"></i> Marketplace</a></li>
+                    <li><a href="rewards.html"><i class="fas fa-star"></i> Rewards</a></li>
+                    <li><a href="community.html"><i class="fas fa-users"></i> Community</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                    <li><a href="../index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <!-- Welcome Banner -->
+            <section style="margin-bottom: 2rem;">
+                <h1 style="color: var(--dark-green);">Welcome back, Rahul! 👋</h1>
+                <p style="color: var(--text-muted);">Here's your eco‑impact summary. Keep up the great work!</p>
+            </section>
+
+            <!-- Statistics Cards -->
+            <section class="dashboard-stats" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-bottom: 2.5rem;">
+                <div class="stat-card">
+                    <i class="fas fa-truck"></i>
+                    <div>
+                        <h3>12</h3>
+                        <p>Total Pickups</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-coins" style="color: #F59E0B;"></i>
+                    <div>
+                        <h3>₹3,250</h3>
+                        <p>Scrap Sold</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-leaf"></i>
+                    <div>
+                        <h3>2,450</h3>
+                        <p>Eco Points</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-gift" style="color: #8B5CF6;"></i>
+                    <div>
+                        <h3>5</h3>
+                        <p>Rewards Earned</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Pickup Requests -->
+            <section style="margin-bottom: 2.5rem;">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Recent Pickup Requests</h2>
+                <table>
+                    <thead>
+                        <tr><th>Waste Type</th><th>Date</th><th>Status</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Plastic</td><td>12 Oct 2026</td><td class="status-completed">Completed</td></tr>
+                        <tr><td>Paper</td><td>08 Oct 2026</td><td class="status-completed">Completed</td></tr>
+                        <tr><td>E‑Waste</td><td>05 Oct 2026</td><td class="status-scheduled">Scheduled</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Recent Scrap Sales -->
+            <section style="margin-bottom: 2.5rem;">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Recent Scrap Sales</h2>
+                <table>
+                    <thead>
+                        <tr><th>Material</th><th>Amount</th><th>Status</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Copper Wire</td><td>₹2,400</td><td class="status-paid">Paid</td></tr>
+                        <tr><td>Old Newspaper</td><td>₹180</td><td class="status-paid">Paid</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Eco Impact Summary -->
+            <section style="margin-bottom: 2.5rem;">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Your Eco Impact</h2>
+                <div class="eco-impact">
+                    <div class="eco-card">
+                        <i class="fas fa-recycle" style="color: var(--primary-green);"></i>
+                        <h3>85 kg</h3>
+                        <p>Waste Recycled</p>
+                    </div>
+                    <div class="eco-card">
+                        <i class="fas fa-cloud" style="color: var(--secondary-blue);"></i>
+                        <h3>210 kg</h3>
+                        <p>Carbon Saved</p>
+                    </div>
+                    <div class="eco-card">
+                        <i class="fas fa-tree" style="color: var(--dark-green);"></i>
+                        <h3>5 Trees</h3>
+                        <p>Equivalent Saved</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="quick-actions">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Quick Actions</h2>
+                <a href="pickup.html" class="btn btn-primary"><i class="fas fa-truck"></i> Schedule Pickup</a>
+                <a href="sell-scrap.html" class="btn btn-outline"><i class="fas fa-coins"></i> Sell Scrap</a>
+                <a href="recycling-centers.html" class="btn btn-outline"><i class="fas fa-map-marker-alt"></i> Find Centers</a>
+                <a href="services.html" class="btn btn-outline"><i class="fas fa-broom"></i> Book Cleaning</a>
+            </section>
+        </main>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" style="margin-top: 0;">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Swachh360</h4>
+                    <p>India's smart waste management and sustainability platform.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="pickup.html">Waste Pickup</a></li>
+                        <li><a href="recycling-centers.html">Recycling Centers</a></li>
+                        <li><a href="marketplace.html">Scrap Selling</a></li>
+                        <li><a href="services.html">Cleaning Services</a></li>
+                        <li><a href="rewards.html">Eco Rewards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="community.html">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swachh360. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="../js/app.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/animations.js"></script>
+</body>
+</html>

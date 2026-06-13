@@ -1,0 +1,258 @@
+/* =============================================
+   SWACHH360 - COMMUNITY.CSS
+   Report cards, community feed, cleanup drives,
+   user avatars, image previews, modern styling,
+   Swachh360 green & blue theme, responsive.
+   ============================================= */
+
+/* ---------- Root Variables (mirrored) ---------- */
+:root {
+  --primary-green: #22C55E;
+  --dark-green:   #15803D;
+  --secondary-blue: #0EA5E9;
+  --white:        #FFFFFF;
+  --light-gray:   #F8FAFC;
+  --text-dark:    #1E293B;
+  --text-muted:   #64748B;
+  --border-light: #E2E8F0;
+  --shadow-sm:    0 2px 8px rgba(0,0,0,0.04);
+  --shadow-md:    0 8px 24px rgba(0,0,0,0.08);
+  --shadow-lg:    0 16px 40px rgba(0,0,0,0.12);
+  --radius-sm:    6px;
+  --radius-md:    10px;
+  --radius-lg:    16px;
+  --transition:   0.3s ease;
+}
+
+/* ==================== REPORT & CLEANUP CARDS (impact-card) ==================== */
+.impact-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.3s, transform 0.2s;
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+}
+
+.impact-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.impact-icon {
+  font-size: 2.5rem;
+  color: var(--primary-green);
+  margin-bottom: 1rem;
+}
+
+.impact-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.8rem;
+}
+
+.impact-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* Form inside impact cards (report forms) */
+.impact-card form {
+  margin-top: auto;
+}
+
+.impact-card .form-group {
+  margin-bottom: 1rem;
+}
+
+.impact-card .form-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.impact-card .form-group input[type="text"],
+.impact-card .form-group textarea,
+.impact-card .form-group input[type="file"] {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  transition: border-color var(--transition);
+  outline: none;
+  font-family: inherit;
+}
+
+.impact-card .form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.impact-card .form-group input:focus,
+.impact-card .form-group textarea:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(34,197,94,0.15);
+}
+
+.impact-card .btn-block {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+/* Cleanup drive cards (same base, no form) */
+.cleanup-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cleanup-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.cleanup-card i {
+  color: var(--secondary-blue);
+  margin-right: 0.5rem;
+}
+
+/* ==================== COMMUNITY FEED ==================== */
+/* Post Composer */
+.post-composer {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 1.8rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 2rem;
+}
+
+.post-composer textarea {
+  width: 100%;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: vertical;
+  transition: border-color var(--transition);
+  outline: none;
+  margin-bottom: 1rem;
+}
+
+.post-composer textarea:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(34,197,94,0.15);
+}
+
+.post-composer input[type="file"] {
+  margin-bottom: 1rem;
+}
+
+.post-composer .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Post Card */
+.post-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.5rem;
+  transition: box-shadow 0.3s;
+}
+
+.post-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* Post Header */
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.post-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-user-info strong {
+  display: block;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.post-user-info span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Post Content */
+.post-content {
+  color: var(--text-dark);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.post-image {
+  width: 100%;
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Post Actions */
+.post-actions {
+  display: flex;
+  gap: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.post-actions span {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.post-actions span:hover {
+  color: var(--primary-green);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media screen and (max-width: 768px) {
+  .impact-card {
+    padding: 1.5rem;
+  }
+  .post-composer {
+    padding: 1.2rem;
+  }
+  .post-card {
+    padding: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .post-actions {
+    gap: 1rem;
+  }
+}

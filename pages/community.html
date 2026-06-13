@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community | Swachh360</title>
+    <meta name="description" content="Report illegal dumping, overflowing bins, join cleanup drives and connect with your community for a cleaner India.">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS Files -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/hero.css">
+    <link rel="stylesheet" href="../css/services.css">
+    <link rel="stylesheet" href="../css/marketplace.css">
+    <link rel="stylesheet" href="../css/locator.css">
+    <link rel="stylesheet" href="../css/rewards.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/community.css">
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-recycle" style="color: #22C55E; font-size: 1.8rem;"></i>
+                    <span>Swachh360</span>
+                </a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="marketplace.html">Marketplace</a></li>
+                    <li><a href="recycling-centers.html">Recycling Centers</a></li>
+                    <li><a href="rewards.html">Rewards</a></li>
+                    <li><a href="community.html" class="active">Community</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-outline">Login</a>
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== PAGE HEADER ==================== -->
+        <section class="page-header" style="background: linear-gradient(135deg, #15803D, #22C55E); padding: 4rem 0; text-align: center; color: white;">
+            <div class="container">
+                <h1 data-aos="fade-up">Community Action</h1>
+                <p data-aos="fade-up" data-aos-delay="100">Report issues, join cleanups, and make your neighbourhood cleaner together.</p>
+            </div>
+        </section>
+
+        <!-- ==================== REPORT SECTION ==================== -->
+        <section style="padding: 4rem 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <!-- Report Illegal Dumping -->
+                    <div class="impact-card" data-aos="fade-up">
+                        <div class="impact-icon"><i class="fas fa-ban"></i></div>
+                        <h3>Report Illegal Dumping</h3>
+                        <p>Spotted garbage dumped illegally? Let authorities know immediately.</p>
+                        <form id="dumping-form">
+                            <div class="form-group">
+                                <label for="dump-location">Location</label>
+                                <input type="text" id="dump-location" required placeholder="Where is it?">
+                            </div>
+                            <div class="form-group">
+                                <label for="dump-desc">Description</label>
+                                <textarea id="dump-desc" rows="3" placeholder="Describe what you see..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="dump-photo">Upload Photo</label>
+                                <input type="file" id="dump-photo" accept="image/*">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-paper-plane"></i> Submit Report</button>
+                        </form>
+                    </div>
+
+                    <!-- Report Overflowing Bins -->
+                    <div class="impact-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="impact-icon"><i class="fas fa-trash-alt"></i></div>
+                        <h3>Report Overflowing Bins</h3>
+                        <p>Notice uncollected waste or overflowing bins? Alert your municipality.</p>
+                        <form id="bins-form">
+                            <div class="form-group">
+                                <label for="bin-location">Location</label>
+                                <input type="text" id="bin-location" required placeholder="Street / area">
+                            </div>
+                            <div class="form-group">
+                                <label for="bin-desc">Issue Details</label>
+                                <textarea id="bin-desc" rows="3" placeholder="Describe the problem..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="bin-photo">Upload Photo</label>
+                                <input type="file" id="bin-photo" accept="image/*">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-exclamation-triangle"></i> Submit Report</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== UPCOMING CLEANUP DRIVES ==================== -->
+        <section style="padding: 4rem 0; background: var(--light-gray);">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Upcoming Cleanup Drives</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    <div class="cleanup-card" data-aos="zoom-in">
+                        <i class="fas fa-calendar-check"></i>
+                        <h3>Beach Cleanup</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Juhu Beach, Mumbai</p>
+                        <p><i class="fas fa-clock"></i> 20 Oct 2026, 7:00 AM</p>
+                        <a href="#" class="btn btn-outline btn-sm">Join Now</a>
+                    </div>
+                    <div class="cleanup-card" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fas fa-tree"></i>
+                        <h3>Park Cleanup</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Lodhi Garden, Delhi</p>
+                        <p><i class="fas fa-clock"></i> 22 Oct 2026, 6:30 AM</p>
+                        <a href="#" class="btn btn-outline btn-sm">Join Now</a>
+                    </div>
+                    <div class="cleanup-card" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fas fa-road"></i>
+                        <h3>Street Cleanup</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> MG Road, Bengaluru</p>
+                        <p><i class="fas fa-clock"></i> 25 Oct 2026, 8:00 AM</p>
+                        <a href="#" class="btn btn-outline btn-sm">Join Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== COMMUNITY FEED ==================== -->
+        <section style="padding: 4rem 0;">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Community Feed</h2>
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <!-- New Post Composer -->
+                    <div class="post-composer" data-aos="fade-up">
+                        <form id="community-post-form">
+                            <textarea placeholder="Share your clean-up story or tip..." rows="3"></textarea>
+                            <input type="file" accept="image/*">
+                            <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Post</button>
+                        </form>
+                    </div>
+
+                    <!-- Post 1 -->
+                    <div class="post-card" data-aos="fade-up">
+                        <div class="post-header">
+                            <img src="../assets/images/user-placeholder.jpg" alt="User" class="post-avatar">
+                            <div class="post-user-info">
+                                <strong>Ravi Mehta</strong>
+                                <span>2 hours ago · Bengaluru</span>
+                            </div>
+                        </div>
+                        <p class="post-content">Organised a small clean-up near my apartment. Collected 15 kg of plastic waste! 💪🌱</p>
+                        <div class="post-actions">
+                            <span><i class="far fa-heart"></i> 24</span>
+                            <span><i class="far fa-comment"></i> 5</span>
+                            <span><i class="far fa-share-square"></i> Share</span>
+                        </div>
+                    </div>
+
+                    <!-- Post 2 -->
+                    <div class="post-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="post-header">
+                            <img src="../assets/images/user-placeholder.jpg" alt="User" class="post-avatar">
+                            <div class="post-user-info">
+                                <strong>Ananya Singh</strong>
+                                <span>5 hours ago · Mumbai</span>
+                            </div>
+                        </div>
+                        <p class="post-content">Thanks to Swachh360, I sold 20 kg of newspapers and earned ₹240 & Eco Points! Highly recommended.</p>
+                        <img src="../assets/images/product-placeholder.jpg" alt="Newspapers" class="post-image">
+                        <div class="post-actions">
+                            <span><i class="far fa-heart"></i> 18</span>
+                            <span><i class="far fa-comment"></i> 3</span>
+                            <span><i class="far fa-share-square"></i> Share</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Swachh360</h4>
+                    <p>India's smart waste management and sustainability platform.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="pickup.html">Waste Pickup</a></li>
+                        <li><a href="recycling-centers.html">Recycling Centers</a></li>
+                        <li><a href="marketplace.html">Scrap Selling</a></li>
+                        <li><a href="services.html">Cleaning Services</a></li>
+                        <li><a href="rewards.html">Eco Rewards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="community.html">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swachh360. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="../js/app.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/animations.js"></script>
+</body>
+</html>

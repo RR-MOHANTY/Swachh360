@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1,
+    "centerName": "GreenCycle Recycling Center",
+    "state": "Odisha",
+    "district": "Khordha",
+    "city": "Bhubaneswar",
+    "address": "Patia Main Road, Bhubaneswar",
+    "phone": "9876543210",
+    "services": [
+      "Plastic Recycling",
+      "Paper Recycling",
+      "E-Waste Collection"
+    ]
+  },
+  {
+    "id": 2,
+    "centerName": "EcoWaste Solutions",
+    "state": "Odisha",
+    "district": "Cuttack",
+    "city": "Cuttack",
+    "address": "Link Road, Cuttack",
+    "phone": "9876543211",
+    "services": [
+      "Metal Recycling",
+      "Glass Recycling"
+    ]
+  },
+  {
+    "id": 3,
+    "centerName": "CleanEarth Recyclers",
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "city": "Kolkata",
+    "address": "Salt Lake Sector V",
+    "phone": "9876543212",
+    "services": [
+      "Plastic Recycling",
+      "E-Waste"
+    ]
+  },
+  {
+    "id": 4,
+    "centerName": "SmartRecycle Hub",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "city": "Mumbai",
+    "address": "Andheri East",
+    "phone": "9876543213",
+    "services": [
+      "Paper Recycling",
+      "Metal Recycling"
+    ]
+  },
+  {
+    "id": 5,
+    "centerName": "GreenLoop India",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "city": "New Delhi",
+    "address": "Connaught Place",
+    "phone": "9876543214",
+    "services": [
+      "E-Waste",
+      "Battery Collection"
+    ]
+  },
+  {
+    "id": 6,
+    "centerName": "EcoPlanet Recycling",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "city": "Bengaluru",
+    "address": "Whitefield",
+    "phone": "9876543215",
+    "services": [
+      "Plastic Recycling",
+      "Glass Recycling"
+    ]
+  },
+  {
+    "id": 7,
+    "centerName": "Recycle Nation",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "city": "Chennai",
+    "address": "Anna Nagar",
+    "phone": "9876543216",
+    "services": [
+      "Paper Recycling",
+      "E-Waste"
+    ]
+  },
+  {
+    "id": 8,
+    "centerName": "Circular Economy Center",
+    "state": "Telangana",
+    "district": "Hyderabad",
+    "city": "Hyderabad",
+    "address": "Hitech City",
+    "phone": "9876543217",
+    "services": [
+      "Plastic Recycling",
+      "Metal Recycling"
+    ]
+  },
+  {
+    "id": 9,
+    "centerName": "EcoFuture Recyclers",
+    "state": "Punjab",
+    "district": "Ludhiana",
+    "city": "Ludhiana",
+    "address": "Industrial Area",
+    "phone": "9876543218",
+    "services": [
+      "Metal Recycling",
+      "Battery Recycling"
+    ]
+  },
+  {
+    "id": 10,
+    "centerName": "NorthEast Green Center",
+    "state": "Assam",
+    "district": "Kamrup Metro",
+    "city": "Guwahati",
+    "address": "GS Road",
+    "phone": "9876543219",
+    "services": [
+      "Plastic Recycling",
+      "Paper Recycling"
+    ]
+  }
+]

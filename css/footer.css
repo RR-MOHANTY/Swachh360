@@ -1,0 +1,203 @@
+/* =============================================
+   SWACHH360 - FOOTER.CSS
+   Multi‑column professional footer with links,
+   social icons, newsletter form & bottom bar.
+   ============================================= */
+
+/* --- Color Variables (mirrored) --- */
+:root {
+  --primary-green: #22C55E;
+  --dark-green:   #15803D;
+  --white:        #FFFFFF;
+  --light-gray:   #F8FAFC;
+  --text-dark:    #1E293B;
+  --text-muted:   #64748B;
+  --border-light: #E2E8F0;
+  --shadow-sm:    0 2px 8px rgba(0,0,0,0.04);
+  --radius-md:    10px;
+  --transition:   0.3s ease;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  background: #0F172A;                /* deep navy for premium contrast */
+  color: #CBD5E1;                     /* soft light text */
+  padding: 4rem 0 0;
+  font-size: 0.95rem;
+}
+
+.footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ---------- GRID LAYOUT ---------- */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-col h4 {
+  color: var(--white);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  position: relative;
+  padding-bottom: 0.6rem;
+}
+
+.footer-col h4::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 30px;
+  height: 2px;
+  background: var(--primary-green);
+}
+
+.footer-col p {
+  margin-bottom: 0.8rem;
+  line-height: 1.7;
+  color: #94A3B8;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-col ul li a {
+  color: #94A3B8;
+  text-decoration: none;
+  transition: color var(--transition), padding-left var(--transition);
+  display: inline-block;
+}
+
+.footer-col ul li a:hover {
+  color: var(--primary-green);
+  padding-left: 5px;
+}
+
+/* ---------- SOCIAL ICONS ---------- */
+.social-links {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  color: #CBD5E1;
+  font-size: 1rem;
+  transition: background var(--transition), color var(--transition), transform var(--transition);
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  background: var(--primary-green);
+  color: var(--white);
+  transform: translateY(-3px);
+}
+
+/* ---------- CONTACT (Emergency & Email) ---------- */
+.footer-col p i {
+  margin-right: 0.5rem;
+  color: var(--primary-green);
+  width: 16px;
+  text-align: center;
+}
+
+/* ---------- NEWSLETTER FORM ---------- */
+.newsletter-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.newsletter-form input[type="email"] {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.05);
+  border-radius: var(--radius-md);
+  color: var(--white);
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.newsletter-form input[type="email"]::placeholder {
+  color: #64748B;
+}
+
+.newsletter-form input[type="email"]:focus {
+  border-color: var(--primary-green);
+  background: rgba(255,255,255,0.08);
+}
+
+.newsletter-form button {
+  padding: 0.7rem 1.2rem;
+  background: var(--primary-green);
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+
+.newsletter-form button:hover {
+  background: var(--dark-green);
+}
+
+/* ---------- BOTTOM BAR ---------- */
+.footer-bottom {
+  padding: 1.5rem 0;
+  text-align: center;
+  color: #64748B;
+  font-size: 0.85rem;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* ========== RESPONSIVE ========== */
+@media screen and (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  .footer-col:first-child {
+    grid-column: span 2;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .footer-col:first-child {
+    grid-column: span 1;
+  }
+  .social-links {
+    justify-content: center;
+  }
+  .footer-bottom {
+    text-align: center;
+  }
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Waste Pickup | Swachh360</title>
+    <meta name="description" content="Book doorstep waste collection – plastic, paper, metal, e‑waste and more. Choose daily, weekly or monthly pickup.">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS Files -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/hero.css">
+    <link rel="stylesheet" href="../css/services.css">
+    <link rel="stylesheet" href="../css/marketplace.css">
+    <link rel="stylesheet" href="../css/locator.css">
+    <link rel="stylesheet" href="../css/rewards.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pickup.css">
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-recycle" style="color: #22C55E; font-size: 1.8rem;"></i>
+                    <span>Swachh360</span>
+                </a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="marketplace.html">Marketplace</a></li>
+                    <li><a href="recycling-centers.html">Recycling Centers</a></li>
+                    <li><a href="rewards.html">Rewards</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-outline"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="signup.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Sign Up</a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== PAGE HEADER ==================== -->
+        <section class="page-header" style="background: linear-gradient(135deg, #15803D, #22C55E); padding: 4rem 0; text-align: center; color: white;">
+            <div class="container">
+                <h1 data-aos="fade-up">Schedule Waste Pickup</h1>
+                <p data-aos="fade-up" data-aos-delay="100">Book doorstep waste collection anywhere in India</p>
+            </div>
+        </section>
+
+        <!-- ==================== PICKUP FORM & PRICING ==================== -->
+        <section class="pickup-section" style="padding: 4rem 0;">
+            <div class="container">
+                <div class="pickup-grid">
+                    <!-- Form Column -->
+                    <div class="pickup-form-card" data-aos="fade-right">
+                        <h2>Pickup Request Form</h2>
+                        <form id="pickup-form">
+                            <div class="form-group">
+                                <label for="fullName">Full Name <span style="color: red;">*</span></label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="mobile">Mobile Number <span style="color: red;">*</span></label>
+                                <input type="tel" id="mobile" name="mobile" required placeholder="+91 00000 00000">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="state">State / UT <span style="color: red;">*</span></label>
+                                <select id="state" name="state" required>
+                                    <option value="">Select State</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="district">District <span style="color: red;">*</span></label>
+                                <select id="district" name="district" required>
+                                    <option value="">Select District</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="city">City <span style="color: red;">*</span></label>
+                                <input type="text" id="city" name="city" required placeholder="Enter city">
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Full Address <span style="color: red;">*</span></label>
+                                <textarea id="address" name="address" rows="3" required placeholder="House/Flat, Street, Landmark, Pincode"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="wasteType">Waste Type <span style="color: red;">*</span></label>
+                                <select id="wasteType" name="wasteType" required>
+                                    <option value="">Select Waste Type</option>
+                                    <option value="plastic">Plastic</option>
+                                    <option value="paper">Paper</option>
+                                    <option value="metal">Metal</option>
+                                    <option value="glass">Glass</option>
+                                    <option value="ewaste">E‑Waste</option>
+                                    <option value="organic">Organic Waste</option>
+                                    <option value="mixed">Mixed Waste</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="frequency">Pickup Frequency <span style="color: red;">*</span></label>
+                                <select id="frequency" name="frequency" required>
+                                    <option value="">Select Frequency</option>
+                                    <option value="one-time">One Time</option>
+                                    <option value="daily">Daily</option>
+                                    <option value="weekly">Weekly</option>
+                                    <option value="monthly">Monthly</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="pickupDate">Preferred Date <span style="color: red;">*</span></label>
+                                <input type="date" id="pickupDate" name="pickupDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pickupTime">Preferred Time</label>
+                                <input type="time" id="pickupTime" name="pickupTime">
+                            </div>
+                            <div class="form-group">
+                                <label for="notes">Additional Notes</label>
+                                <textarea id="notes" name="notes" rows="2" placeholder="Any special instructions..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Submit Pickup Request
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Pricing / Info Column -->
+                    <div class="pickup-info" data-aos="fade-left">
+                        <div class="pricing-card">
+                            <h3><i class="fas fa-calculator"></i> Estimated Cost</h3>
+                            <div id="pricing-display">
+                                <p><strong>Waste Type:</strong> <span id="displayWaste">—</span></p>
+                                <p><strong>Frequency:</strong> <span id="displayFrequency">—</span></p>
+                                <hr>
+                                <p style="font-size: 1.4rem; font-weight: 700;">₹ <span id="displayCost">0</span></p>
+                                <small style="color: var(--text-muted);">* Final cost may vary after assessment</small>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <h3>Why Choose Swachh360?</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Verified & trained collectors</li>
+                                <li><i class="fas fa-check-circle"></i> Real‑time tracking</li>
+                                <li><i class="fas fa-check-circle"></i> Eco Points on every pickup</li>
+                                <li><i class="fas fa-check-circle"></i> Flexible scheduling</li>
+                                <li><i class="fas fa-check-circle"></i> 100% safe disposal</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BOOKING SUCCESS MODAL ==================== -->
+        <div id="success-modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <i class="fas fa-check-circle" style="font-size: 4rem; color: var(--primary-green); margin-bottom: 1rem;"></i>
+                <h2>Booking Successful!</h2>
+                <p>Your pickup request has been submitted. Our team will confirm the schedule shortly.</p>
+                <button onclick="closeModal()" class="btn btn-primary" style="margin-top: 1.5rem;">OK</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Swachh360</h4>
+                    <p>India's smart waste management and sustainability platform.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="pickup.html">Waste Pickup</a></li>
+                        <li><a href="recycling-centers.html">Recycling Centers</a></li>
+                        <li><a href="marketplace.html">Scrap Selling</a></li>
+                        <li><a href="services.html">Cleaning Services</a></li>
+                        <li><a href="rewards.html">Eco Rewards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="community.html">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swachh360. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="../js/app.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/locator.js"></script>
+    <script src="../js/pickup.js"></script>
+    <script src="../js/animations.js"></script>
+    <script>
+        // Modal close function (called by button onclick)
+        function closeModal() {
+            document.getElementById('success-modal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

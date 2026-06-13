@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards | Swachh360</title>
+    <meta name="description" content="Earn Eco Points for recycling and waste management. Redeem points for coupons, cashback, and exclusive rewards.">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS Files -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/hero.css">
+    <link rel="stylesheet" href="../css/services.css">
+    <link rel="stylesheet" href="../css/marketplace.css">
+    <link rel="stylesheet" href="../css/locator.css">
+    <link rel="stylesheet" href="../css/rewards.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-recycle" style="color: #22C55E; font-size: 1.8rem;"></i>
+                    <span>Swachh360</span>
+                </a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="marketplace.html">Marketplace</a></li>
+                    <li><a href="recycling-centers.html">Recycling Centers</a></li>
+                    <li><a href="rewards.html" class="active">Rewards</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-outline">Login</a>
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== PAGE HEADER ==================== -->
+        <section class="page-header" style="background: linear-gradient(135deg, #15803D, #22C55E); padding: 4rem 0; text-align: center; color: white;">
+            <div class="container">
+                <h1 data-aos="fade-up">Rewards & Achievements</h1>
+                <p data-aos="fade-up" data-aos-delay="100">Earn Eco Points for every green action. Redeem for exciting rewards!</p>
+            </div>
+        </section>
+
+        <!-- ==================== REWARDS DASHBOARD ==================== -->
+        <section class="rewards-dashboard" style="padding: 4rem 0;">
+            <div class="container">
+                <!-- Eco Points Card -->
+                <div class="eco-points-card" data-aos="fade-up" style="margin-bottom: 2rem;">
+                    <span class="points-header">Your Eco Points</span>
+                    <div class="points-value">2,450</div>
+                    <span class="points-sub">Earn more to unlock premium rewards</span>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1rem;">Redeem Now</a>
+                </div>
+
+                <!-- Badges Section -->
+                <div class="badges" data-aos="fade-up" data-aos-delay="100" style="margin-bottom: 2rem;">
+                    <h3><i class="fas fa-medal"></i> Badges Earned</h3>
+                    <div class="badge-grid">
+                        <div class="badge-item">
+                            <span class="badge-icon">🌱</span>
+                            <span class="badge-name">Eco Starter</span>
+                        </div>
+                        <div class="badge-item">
+                            <span class="badge-icon">♻️</span>
+                            <span class="badge-name">Recycler Pro</span>
+                        </div>
+                        <div class="badge-item locked">
+                            <span class="badge-icon">🔒</span>
+                            <span class="badge-name">Zero Waste Hero</span>
+                        </div>
+                        <div class="badge-item locked">
+                            <span class="badge-icon">🔒</span>
+                            <span class="badge-name">Community Champion</span>
+                        </div>
+                        <div class="badge-item">
+                            <span class="badge-icon">⚡</span>
+                            <span class="badge-name">Energy Saver</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements List -->
+                <div class="achievements" data-aos="fade-up" data-aos-delay="200" style="margin-bottom: 2rem;">
+                    <h3><i class="fas fa-trophy"></i> Achievements</h3>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <div class="ach-icon"><i class="fas fa-recycle"></i></div>
+                            <div class="ach-info">
+                                <div class="ach-title">First Recycling</div>
+                                <div class="ach-desc">Completed your first waste pickup</div>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="ach-icon"><i class="fas fa-truck"></i></div>
+                            <div class="ach-info">
+                                <div class="ach-title">Regular Recycler</div>
+                                <div class="ach-desc">5 pickups in the last month</div>
+                            </div>
+                        </div>
+                        <div class="achievement-item locked">
+                            <div class="ach-icon"><i class="fas fa-gem"></i></div>
+                            <div class="ach-info">
+                                <div class="ach-title">Waste Warrior</div>
+                                <div class="ach-desc">Recycle 500 kg waste (progress: 85kg)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leaderboard -->
+                <div class="leaderboard" data-aos="fade-up" data-aos-delay="300" style="margin-bottom: 2rem;">
+                    <h3><i class="fas fa-list-ol"></i> Top Recyclers Leaderboard</h3>
+                    <table class="leaderboard-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Name</th>
+                                <th>Points</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="rank-badge rank-1">1</span></td>
+                                <td>Anita Sharma</td>
+                                <td>5,200</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge rank-2">2</span></td>
+                                <td>Rajesh Kumar</td>
+                                <td>4,850</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge rank-3">3</span></td>
+                                <td>Priya Patel</td>
+                                <td>4,320</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge rank-other">4</span></td>
+                                <td>You</td>
+                                <td>2,450</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Rewards Store -->
+                <div class="rewards-store" data-aos="fade-up" data-aos-delay="400">
+                    <h3>Redeem Your Points</h3>
+                    <div class="rewards-showcase">
+                        <div class="reward-card">
+                            <i class="fas fa-tag"></i>
+                            <h3>10% Off Pickup</h3>
+                            <p>500 Points</p>
+                            <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                        </div>
+                        <div class="reward-card">
+                            <i class="fas fa-gift"></i>
+                            <h3>Recycled Bag</h3>
+                            <p>250 Points</p>
+                            <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                        </div>
+                        <div class="reward-card">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <h3>₹100 Cashback</h3>
+                            <p>1,000 Points</p>
+                            <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                        </div>
+                        <div class="reward-card">
+                            <i class="fas fa-leaf"></i>
+                            <h3>Plant a Tree</h3>
+                            <p>200 Points</p>
+                            <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Swachh360</h4>
+                    <p>India's smart waste management and sustainability platform.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="pickup.html">Waste Pickup</a></li>
+                        <li><a href="recycling-centers.html">Recycling Centers</a></li>
+                        <li><a href="marketplace.html">Scrap Selling</a></li>
+                        <li><a href="services.html">Cleaning Services</a></li>
+                        <li><a href="rewards.html">Eco Rewards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="community.html">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swachh360. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="../js/app.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/animations.js"></script>
+</body>
+</html>

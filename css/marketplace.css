@@ -1,0 +1,310 @@
+/* =============================================
+   SWACHH360 - MARKETPLACE.CSS
+   Premium startup marketplace UI: green & blue 
+   sustainability theme, modern cards, filters,
+   search bar, responsive design.
+   ============================================= */
+
+/* ---------- Root Variables (local) ---------- */
+:root {
+  --primary-green: #22C55E;
+  --dark-green:   #15803D;
+  --secondary-blue: #0EA5E9;
+  --white:        #FFFFFF;
+  --light-gray:   #F8FAFC;
+  --text-dark:    #1E293B;
+  --text-muted:   #64748B;
+  --border-light: #E2E8F0;
+  --shadow-sm:    0 2px 8px rgba(0,0,0,0.04);
+  --shadow-md:    0 8px 24px rgba(0,0,0,0.08);
+  --shadow-lg:    0 16px 40px rgba(0,0,0,0.12);
+  --radius-sm:    6px;
+  --radius-md:    10px;
+  --radius-lg:    16px;
+  --transition:   0.3s ease;
+}
+
+/* ---------- Marketplace Header ---------- */
+.marketplace-header {
+  background: linear-gradient(135deg, #15803D 0%, #22C55E 100%);
+  padding: 4rem 0;
+  text-align: center;
+  color: var(--white);
+}
+
+.marketplace-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.marketplace-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* ---------- Filter Section ---------- */
+.marketplace-filters {
+  background: var(--light-gray);
+  padding: 2rem 0;
+}
+
+.search-bar {
+  position: relative;
+  flex: 1;
+  min-width: 280px;
+  max-width: 500px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 0.85rem 1rem 0.85rem 2.8rem;
+  border: 1px solid var(--border-light);
+  border-radius: 50px;
+  font-size: 0.95rem;
+  background: var(--white);
+  outline: none;
+  transition: var(--transition);
+}
+
+.search-bar input:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(34,197,94,0.15);
+}
+
+.search-bar i {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* ---------- Category Filter Buttons ---------- */
+.category-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.filter-btn {
+  padding: 0.6rem 1.5rem;
+  border: 1px solid var(--border-light);
+  background: var(--white);
+  color: var(--text-dark);
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.filter-btn:hover {
+  border-color: var(--primary-green);
+  color: var(--primary-green);
+}
+
+.filter-btn.active {
+  background: var(--primary-green);
+  border-color: var(--primary-green);
+  color: var(--white);
+  box-shadow: 0 4px 12px rgba(34,197,94,0.3);
+}
+
+/* ---------- Product Grid ---------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* ---------- Product Card ---------- */
+.product-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.product-img {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: var(--light-gray);
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img img {
+  transform: scale(1.05);
+}
+
+/* Category badge */
+.product-card .category {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  background: rgba(14,165,233,0.1);
+  color: var(--secondary-blue);
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 1rem 0 0.3rem 1rem;
+  align-self: flex-start;
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  padding: 0 1rem;
+  margin: 0.5rem 0;
+  line-height: 1.3;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #F59E0B;
+}
+
+.rating span {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-left: 0.3rem;
+}
+
+.price {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--dark-green);
+  padding: 0 1rem;
+  margin: 0.5rem 0 0.2rem;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  padding: 0 1rem;
+  margin-bottom: 1rem;
+}
+
+.location i {
+  color: var(--secondary-blue);
+  font-size: 0.8rem;
+}
+
+/* View Details Button */
+.product-card .btn {
+  display: block;
+  width: calc(100% - 2rem);
+  margin: 0 1rem 1.2rem;
+  padding: 0.65rem 0;
+  text-align: center;
+  background: var(--primary-green);
+  color: var(--white);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition);
+  border: 2px solid var(--primary-green);
+}
+
+.product-card .btn:hover {
+  background: var(--dark-green);
+  border-color: var(--dark-green);
+  box-shadow: var(--shadow-md);
+}
+
+/* ---------- No Results ---------- */
+#noResults {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: var(--text-muted);
+}
+#noResults i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Sort Wrapper ---------- */
+.sort-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.sort-wrapper label {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.sort-wrapper select {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+/* ---------- Responsive Design ---------- */
+@media screen and (max-width: 768px) {
+  .marketplace-header h1 {
+    font-size: 2rem;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.2rem;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 1.2rem;
+    font-size: 0.8rem;
+  }
+
+  .product-card h3 {
+    font-size: 1rem;
+  }
+  .price {
+    font-size: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

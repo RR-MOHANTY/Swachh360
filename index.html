@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swachh360 – India's Smart Waste Management & Sustainability Platform</title>
+    <meta name="description" content="Schedule waste collection, recycle responsibly, sell scrap, find recycling centers and book cleaning services across India.">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/services.css">
+    <link rel="stylesheet" href="css/marketplace.css">
+    <link rel="stylesheet" href="css/locator.css">
+    <link rel="stylesheet" href="css/rewards.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-recycle" style="color: #22C55E; font-size: 1.8rem;"></i>
+                    <span>Swachh360</span>
+                </a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="pages/services.html">Services</a></li>
+                    <li><a href="pages/marketplace.html">Marketplace</a></li>
+                    <li><a href="pages/recycling-centers.html">Recycling Centers</a></li>
+                    <li><a href="pages/rewards.html">Rewards</a></li>
+                    <li><a href="pages/community.html">Community</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="pages/login.html" class="btn btn-outline"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="pages/signup.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Sign Up</a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="hero" id="hero">
+            <div class="floating-icons">
+                <i class="fas fa-recycle"></i>
+                <i class="fas fa-leaf"></i>
+                <i class="fas fa-trash-alt"></i>
+                <i class="fas fa-globe-asia"></i>
+                <i class="fas fa-seedling"></i>
+            </div>
+            <div class="hero-content">
+                <h1>India's Smart Waste Management & Sustainability Platform</h1>
+                <p>Schedule waste collection, recycle responsibly, sell scrap, find recycling centers and book cleaning services across India.</p>
+                <div class="hero-buttons">
+                    <a href="pages/pickup.html" class="btn btn-primary"><i class="fas fa-truck"></i> Schedule Pickup</a>
+                    <a href="pages/marketplace.html" class="btn btn-outline"><i class="fas fa-coins"></i> Sell Scrap</a>
+                    <a href="pages/recycling-centers.html" class="btn btn-secondary"><i class="fas fa-map-marker-alt"></i> Find Recycling Centers</a>
+                </div>
+                <div class="trust-badges">
+                    <div class="badge"><i class="fas fa-shield-alt"></i><span>100% Secure</span></div>
+                    <div class="badge"><i class="fas fa-leaf"></i><span>Eco-Friendly</span></div>
+                    <div class="badge"><i class="fas fa-users"></i><span>50K+ Users</span></div>
+                </div>
+                <div class="stats-preview">
+                    <div class="stat"><span class="stat-number">1M+</span><span class="stat-label">Kg Waste Recycled</span></div>
+                    <div class="stat"><span class="stat-number">5K+</span><span class="stat-label">Pickup Requests</span></div>
+                    <div class="stat"><span class="stat-number">1000+</span><span class="stat-label">Recycling Partners</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== STATISTICS SECTION ==================== -->
+        <section class="stats" id="stats">
+            <div class="container">
+                <div class="stat-item" data-aos="fade-up">
+                    <i class="fas fa-recycle"></i>
+                    <h3>1M+</h3>
+                    <p>Kg Waste Recycled</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-users"></i>
+                    <h3>50K+</h3>
+                    <p>Active Users</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-truck"></i>
+                    <h3>5K+</h3>
+                    <p>Pickup Requests</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-handshake"></i>
+                    <h3>1000+</h3>
+                    <p>Recycling Partners</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SERVICES SECTION ==================== -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card" data-aos="zoom-in">
+                        <i class="fas fa-trash-alt"></i>
+                        <h3>Waste Collection</h3>
+                        <p>Schedule daily, weekly, or monthly doorstep pickup for all types of household and commercial waste.</p>
+                        <a href="pages/pickup.html" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fas fa-recycle"></i>
+                        <h3>Recycling Services</h3>
+                        <p>Connect with certified recyclers. Drop off or request pickup for plastic, paper, glass, metal, and more.</p>
+                        <a href="pages/recycling-centers.html" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fas fa-laptop-medical"></i>
+                        <h3>E-Waste Collection</h3>
+                        <p>Safely dispose of electronic items – phones, laptops, batteries, chargers, and computer parts.</p>
+                        <a href="pages/pickup.html" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                        <i class="fas fa-store-alt"></i>
+                        <h3>Scrap Marketplace</h3>
+                        <p>Sell metals, paper, plastic, and e-waste directly to verified scrap dealers at the best rates.</p>
+                        <a href="pages/marketplace.html" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
+                        <i class="fas fa-broom"></i>
+                        <h3>Cleaning Services</h3>
+                        <p>Book professional home, garden, vehicle, and event cleaning services at your doorstep.</p>
+                        <a href="pages/services.html" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card" data-aos="zoom-in" data-aos-delay="500">
+                        <i class="fas fa-star"></i>
+                        <h3>Rewards Program</h3>
+                        <p>Earn Eco Points for every green action – recycling, referrals, cleanup drives – and redeem rewards.</p>
+                        <a href="pages/rewards.html" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== MARKETPLACE PREVIEW ==================== -->
+        <section class="marketplace-preview" id="marketplace-preview">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Marketplace Preview</h2>
+                <p class="section-subtitle" data-aos="fade-up">Buy & sell scrap, recycled products, and reusable materials</p>
+                <div class="product-grid">
+                    <div class="product-card" data-aos="flip-left">
+                        <div class="product-img"><img src="assets/images/product-placeholder.jpg" alt="Plastic Scrap Bundle"></div>
+                        <span class="category">Plastic Scrap</span>
+                        <h3>PET Bottle Bales</h3>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(4.5/5)</span></div>
+                        <p class="price">₹25/kg</p>
+                        <a href="pages/marketplace.html" class="btn btn-primary btn-sm">View Details</a>
+                    </div>
+                    <div class="product-card" data-aos="flip-left" data-aos-delay="100">
+                        <div class="product-img"><img src="assets/images/product-placeholder.jpg" alt="Copper Scrap"></div>
+                        <span class="category">Metal Scrap</span>
+                        <h3>Copper Wire Scrap</h3>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(5.0/5)</span></div>
+                        <p class="price">₹480/kg</p>
+                        <a href="pages/marketplace.html" class="btn btn-primary btn-sm">View Details</a>
+                    </div>
+                    <div class="product-card" data-aos="flip-left" data-aos-delay="200">
+                        <div class="product-img"><img src="assets/images/product-placeholder.jpg" alt="Newspaper Bundle"></div>
+                        <span class="category">Paper Waste</span>
+                        <h3>Old Newspapers</h3>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(4.3/5)</span></div>
+                        <p class="price">₹12/kg</p>
+                        <a href="pages/marketplace.html" class="btn btn-primary btn-sm">View Details</a>
+                    </div>
+                    <div class="product-card" data-aos="flip-left" data-aos-delay="300">
+                        <div class="product-img"><img src="assets/images/product-placeholder.jpg" alt="Old Mobile Phone"></div>
+                        <span class="category">E-Waste</span>
+                        <h3>Used Smartphones</h3>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i><span>(3.8/5)</span></div>
+                        <p class="price">₹800/piece</p>
+                        <a href="pages/marketplace.html" class="btn btn-primary btn-sm">View Details</a>
+                    </div>
+                    <div class="product-card" data-aos="flip-left" data-aos-delay="400">
+                        <div class="product-img"><img src="assets/images/product-placeholder.jpg" alt="Recycled Plastic Chair"></div>
+                        <span class="category">Recycled Products</span>
+                        <h3>Plastic Chair</h3>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(5.0/5)</span></div>
+                        <p class="price">₹1,499</p>
+                        <a href="pages/marketplace.html" class="btn btn-primary btn-sm">View Details</a>
+                    </div>
+                    <div class="product-card" data-aos="flip-left" data-aos-delay="500">
+                        <div class="product-img"><img src="assets/images/product-placeholder.jpg" alt="Glass Bottles"></div>
+                        <span class="category">Reusable Materials</span>
+                        <h3>Glass Bottles (Lot)</h3>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(4.1/5)</span></div>
+                        <p class="price">₹150/dozen</p>
+                        <a href="pages/marketplace.html" class="btn btn-primary btn-sm">View Details</a>
+                    </div>
+                </div>
+                <div class="text-center mt-4" data-aos="fade-up">
+                    <a href="pages/marketplace.html" class="btn btn-primary">View Full Marketplace</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== RECYCLING CENTER LOCATOR ==================== -->
+        <section class="locator" id="locator">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Find Recycling Centers Near You</h2>
+                <div class="locator-form" data-aos="fade-right">
+                    <div class="form-group">
+                        <label for="state">State / UT</label>
+                        <select id="state" name="state"><option value="">Select State</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="district">District</label>
+                        <select id="district" name="district"><option value="">Select District</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" placeholder="Enter city name">
+                    </div>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-search"></i> Search Centers</button>
+                </div>
+                <div class="center-results" data-aos="fade-left">
+                    <div class="center-card">
+                        <div class="center-icon"><i class="fas fa-recycle"></i></div>
+                        <div class="center-details">
+                            <h4>Green Earth Recyclers</h4>
+                            <p class="address"><i class="fas fa-map-marker-alt"></i> 12, MG Road, Bengaluru, Karnataka - 560001</p>
+                            <p class="contact"><i class="fas fa-phone-alt"></i> +91-9876543210</p>
+                            <div class="services-tags"><span>Plastic</span><span>Paper</span><span>Metal</span><span>E‑Waste</span></div>
+                        </div>
+                    </div>
+                    <div class="center-card">
+                        <div class="center-icon"><i class="fas fa-industry"></i></div>
+                        <div class="center-details">
+                            <h4>Swachh Recycling Hub</h4>
+                            <p class="address"><i class="fas fa-map-marker-alt"></i> 45, Lajpat Nagar, New Delhi - 110024</p>
+                            <p class="contact"><i class="fas fa-phone-alt"></i> +91-9812345678</p>
+                            <div class="services-tags"><span>Glass</span><span>Batteries</span><span>Furniture</span></div>
+                        </div>
+                    </div>
+                    <div class="center-card">
+                        <div class="center-icon"><i class="fas fa-leaf"></i></div>
+                        <div class="center-details">
+                            <h4>Eco-Friendly Disposal Co.</h4>
+                            <p class="address"><i class="fas fa-map-marker-alt"></i> 78, Salt Lake, Kolkata, West Bengal - 700091</p>
+                            <p class="contact"><i class="fas fa-phone-alt"></i> +91-8334056789</p>
+                            <div class="services-tags"><span>Organic Waste</span><span>Cardboard</span><span>Appliances</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== REWARDS SECTION ==================== -->
+        <section class="rewards-preview" id="rewards-preview">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Rewards & Achievements</h2>
+                <div class="eco-points-card" data-aos="fade-up">
+                    <div class="points-header"><i class="fas fa-leaf"></i> Your Eco Points</div>
+                    <div class="points-value">2,450</div>
+                    <div class="points-sub">Earn more to unlock exclusive rewards</div>
+                    <div class="eco-actions">
+                        <a href="pages/rewards.html" class="btn btn-primary"><i class="fas fa-plus-circle"></i> Earn Points</a>
+                        <a href="pages/rewards.html" class="btn btn-outline"><i class="fas fa-gift"></i> Redeem Rewards</a>
+                    </div>
+                </div>
+                <div class="badges" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Achievement Badges</h3>
+                    <div class="badge-grid">
+                        <div class="badge-item"><span class="badge-icon">🌱</span><span class="badge-name">Eco Starter</span></div>
+                        <div class="badge-item"><span class="badge-icon">♻️</span><span class="badge-name">Recycler Pro</span></div>
+                        <div class="badge-item locked"><span class="badge-icon">🔒</span><span class="badge-name">Zero Waste Hero</span></div>
+                        <div class="badge-item locked"><span class="badge-icon">🔒</span><span class="badge-name">Community Champion</span></div>
+                    </div>
+                </div>
+                <div class="progress-tracker" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Monthly Recycling Goal</h3>
+                    <div class="progress-item">
+                        <div class="progress-label"><span>Recycled 18 kg of 25 kg goal</span><span>72%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" style="width:72%;"></div></div>
+                    </div>
+                </div>
+                <div class="leaderboard" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Top Recyclers This Month</h3>
+                    <table class="leaderboard-table">
+                        <thead><tr><th>#</th><th>Name</th><th>Points</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="rank-badge rank-1">1</span></td><td>Anita Sharma</td><td>5,200</td></tr>
+                            <tr><td><span class="rank-badge rank-2">2</span></td><td>Rajesh Kumar</td><td>4,850</td></tr>
+                            <tr><td><span class="rank-badge rank-3">3</span></td><td>Priya Patel</td><td>4,320</td></tr>
+                        </tbody>
+                    </table>
+                    <a href="pages/rewards.html" class="btn btn-link mt-2">View Full Leaderboard <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== COMMUNITY IMPACT ==================== -->
+        <section class="community-impact" id="community-impact">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Community Impact</h2>
+                <p class="section-subtitle" data-aos="fade-up">Together we can make India cleaner, greener, and more sustainable</p>
+                <div class="impact-grid">
+                    <div class="impact-card" data-aos="fade-up">
+                        <div class="impact-icon"><i class="fas fa-ban"></i></div>
+                        <h3>Report Illegal Dumping</h3>
+                        <p>Spot illegal waste dumping? Report it instantly with photo and location.</p>
+                        <a href="pages/community.html" class="btn btn-outline"><i class="fas fa-camera"></i> Report Now</a>
+                    </div>
+                    <div class="impact-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="impact-icon"><i class="fas fa-trash-alt"></i></div>
+                        <h3>Report Overflowing Bins</h3>
+                        <p>Overflowing garbage? Alert your municipality through our platform.</p>
+                        <a href="pages/community.html" class="btn btn-outline"><i class="fas fa-exclamation-triangle"></i> Report Now</a>
+                    </div>
+                    <div class="impact-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="impact-icon"><i class="fas fa-hand-sparkles"></i></div>
+                        <h3>Join Cleanup Drive</h3>
+                        <p>Participate in community drives. Earn Eco Points while making a difference.</p>
+                        <a href="pages/community.html" class="btn btn-outline"><i class="fas fa-calendar-check"></i> Join Now</a>
+                    </div>
+                    <div class="impact-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="impact-icon"><i class="fas fa-seedling"></i></div>
+                        <h3>Sustainability Awareness</h3>
+                        <p>Learn waste segregation, recycling best practices, and sustainable living.</p>
+                        <a href="pages/learning.html" class="btn btn-outline"><i class="fas fa-graduation-cap"></i> Learn More</a>
+                    </div>
+                </div>
+                <div class="impact-stats" data-aos="fade-up" data-aos-delay="400">
+                    <div class="impact-stat-item"><i class="fas fa-users"></i><h3>2,500+</h3><p>Reports Resolved</p></div>
+                    <div class="impact-stat-item"><i class="fas fa-calendar-check"></i><h3>10,000+</h3><p>Cleanup Drives</p></div>
+                    <div class="impact-stat-item"><i class="fas fa-hand-holding-heart"></i><h3>15,000+</h3><p>Active Volunteers</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== TESTIMONIALS ==================== -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">What Our Users Say</h2>
+                <p class="section-subtitle" data-aos="fade-up">Real stories from citizens, recyclers, and businesses across India</p>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card" data-aos="fade-up">
+                        <div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <blockquote><i class="fas fa-quote-left"></i><p>Swachh360 has completely changed how I manage household waste. The pickup service is punctual, and I even earn Eco Points for segregating my trash. Highly recommended!</p></blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/user-placeholder.jpg" alt="Anita Sharma">
+                            <div class="author-info"><strong>Anita Sharma</strong><span>Mumbai, Maharashtra</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        <blockquote><i class="fas fa-quote-left"></i><p>As a scrap dealer, Swachh360's marketplace gives me regular orders and more customers. My business grew 40%!</p></blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/user-placeholder.jpg" alt="Rajesh Kumar">
+                            <div class="author-info"><strong>Rajesh Kumar</strong><span>Jaipur, Rajasthan</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <blockquote><i class="fas fa-quote-left"></i><p>I booked garden cleaning for my society and it was fantastic! The team was on time, thorough, and disposed of green waste responsibly.</p></blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/user-placeholder.jpg" alt="Priya Patel">
+                            <div class="author-info"><strong>Priya Patel</strong><span>Ahmedabad, Gujarat</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Swachh360</h4>
+                    <p>India's smart waste management and sustainability platform. Together for a cleaner, greener future.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="pages/pickup.html">Waste Pickup</a></li>
+                        <li><a href="pages/recycling-centers.html">Recycling Centers</a></li>
+                        <li><a href="pages/marketplace.html">Scrap Selling</a></li>
+                        <li><a href="pages/services.html">Cleaning Services</a></li>
+                        <li><a href="pages/rewards.html">Eco Rewards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="pages/community.html">Community</a></li>
+                        <li><a href="#">Report Issue</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swachh360. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JavaScript Files -->
+    <script src="js/app.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/services.js"></script>
+    <script src="js/marketplace.js"></script>
+    <script src="js/locator.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

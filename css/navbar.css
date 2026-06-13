@@ -1,0 +1,180 @@
+/* =============================================
+   SWACHH360 - NAVBAR.CSS
+   Sticky modern green-navbar with logo, centered
+   navigation, auth buttons & mobile hamburger
+   ============================================= */
+
+/* ---------- BASE RESET FOR NAVBAR ---------- */
+.navbar,
+.navbar * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- STICKY NAVBAR ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  z-index: 1000;
+  transition: box-shadow var(--transition);
+}
+
+/* ---------- CONTAINER (three-column flex) ---------- */
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+/* Logo */
+.logo {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--dark-green);
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+.logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+/* ---------- CENTERED NAVIGATION ---------- */
+.nav-menu {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 1.8rem;
+}
+.nav-menu li a {
+  position: relative;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.3rem 0;
+  transition: color var(--transition);
+}
+/* Underline animation */
+.nav-menu li a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-green);
+  transition: width var(--transition);
+}
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  color: var(--primary-green);
+}
+.nav-menu li a:hover::after,
+.nav-menu li a.active::after {
+  width: 100%;
+}
+
+/* ---------- RIGHT SIDE BUTTONS ---------- */
+.nav-actions {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* ---------- HAMBURGER BUTTON (hidden on desktop) ---------- */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  color: var(--dark-green);
+  font-size: 1.6rem;
+  transition: color var(--transition);
+}
+.hamburger:hover {
+  color: var(--primary-green);
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media screen and (max-width: 768px) {
+  .nav-container {
+    height: 64px;
+    padding: 0 1rem;
+  }
+
+  /* Show hamburger, hide default menu & actions */
+  .hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1001;
+  }
+
+  .nav-menu,
+  .nav-actions {
+    display: none;
+  }
+
+  /* Mobile dropdown when parent has class 'active' (added by JS) */
+  .navbar.active .nav-menu,
+  .navbar.active .nav-actions {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 0;
+    gap: 0;
+  }
+
+  .navbar.active .nav-menu {
+    padding-bottom: 0.5rem;
+  }
+  .navbar.active .nav-actions {
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--light-gray);
+    gap: 0.5rem;
+  }
+
+  /* Vertical menu links */
+  .navbar.active .nav-menu li {
+    width: 100%;
+    text-align: center;
+  }
+  .navbar.active .nav-menu li a {
+    display: block;
+    padding: 0.75rem 1rem;
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  /* Mobile buttons full width */
+  .navbar.active .nav-actions .btn {
+    width: 80%;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,392 @@
+/* =============================================
+   SWACHH360 - REWARDS.CSS (UPGRADED)
+   Modern glassmorphism rewards dashboard with
+   eco points, achievements, badges, leaderboard,
+   rewards store, progress bars & responsive.
+   ============================================= */
+
+/* ---------- Root Variables (mirrored) ---------- */
+:root {
+  --primary-green: #22C55E;
+  --dark-green:   #15803D;
+  --secondary-blue: #0EA5E9;
+  --white:        #FFFFFF;
+  --light-gray:   #F8FAFC;
+  --text-dark:    #1E293B;
+  --text-muted:   #64748B;
+  --gold:         #F59E0B;
+  --silver:       #94A3B8;
+  --bronze:       #D97706;
+  --shadow-sm:    0 2px 8px rgba(0,0,0,0.04);
+  --shadow-md:    0 8px 24px rgba(0,0,0,0.08);
+  --shadow-lg:    0 16px 40px rgba(0,0,0,0.12);
+  --radius-md:    10px;
+  --radius-lg:    16px;
+  --transition:   0.3s ease;
+}
+
+/* ==================== REWARDS DASHBOARD ==================== */
+.rewards-dashboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* ---------- ECO POINTS CARD (glassmorphism) ---------- */
+.eco-points-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-md);
+  transition: box-shadow 0.3s, transform 0.2s;
+  color: var(--text-dark);
+}
+
+.eco-points-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+.eco-points-card .points-header {
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+.eco-points-card .points-value {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--dark-green);
+  line-height: 1.2;
+  margin: 0.4rem 0;
+}
+
+.eco-points-card .points-sub {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.eco-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ---------- ACHIEVEMENT CARDS ---------- */
+.achievements {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.7);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.3s;
+}
+
+.achievements:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.achievements h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  color: var(--dark-green);
+}
+
+.achievement-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  transition: background 0.2s;
+}
+
+.achievement-item:hover {
+  background: rgba(34,197,94,0.05);
+}
+
+.achievement-item .ach-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(34,197,94,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: var(--dark-green);
+}
+
+.achievement-item .ach-info {
+  flex: 1;
+}
+
+.ach-title {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.ach-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.achievement-item.locked {
+  opacity: 0.5;
+  filter: grayscale(0.2);
+}
+
+/* ---------- BADGE CARDS (grid) ---------- */
+.badges {
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.7);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.badges h3 {
+  margin-bottom: 1.5rem;
+  color: var(--dark-green);
+}
+
+.badge-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+}
+
+.badge-item {
+  background: var(--light-gray);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 0.5rem;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: default;
+}
+
+.badge-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.badge-item .badge-icon {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.badge-item .badge-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-dark);
+}
+
+.badge-item.locked .badge-icon {
+  filter: grayscale(100%);
+  opacity: 0.6;
+}
+
+/* ---------- LEADERBOARD TABLE ---------- */
+.leaderboard {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.8);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.leaderboard h3 {
+  margin-bottom: 1rem;
+  color: var(--dark-green);
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.leaderboard-table th {
+  text-align: left;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.leaderboard-table td {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.rank-badge {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  text-align: center;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.rank-1 { background: #FEF3C7; color: #92400E; }
+.rank-2 { background: #E2E8F0; color: #475569; }
+.rank-3 { background: #FED7AA; color: #9A3412; }
+.rank-other { background: #F1F5F9; color: #64748B; }
+
+/* ---------- PROGRESS BARS ---------- */
+.progress-tracker {
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.progress-tracker h3 {
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+
+.progress-item {
+  margin-bottom: 1.2rem;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  margin-bottom: 0.4rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #E2E8F0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #22C55E, #0EA5E9);
+  transition: width 0.8s ease;
+}
+
+/* ---------- REWARDS STORE CARDS ---------- */
+.rewards-store {
+  margin-top: 2rem;
+}
+
+.rewards-store h3 {
+  margin-bottom: 1.5rem;
+  color: var(--dark-green);
+}
+
+.rewards-showcase {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.reward-card {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.8);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.reward-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-green);
+}
+
+.reward-card i {
+  font-size: 2.5rem;
+  color: var(--primary-green);
+  margin-bottom: 1rem;
+}
+
+.reward-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+.reward-card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+
+.reward-card .btn {
+  width: 100%;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media screen and (max-width: 1024px) {
+  .rewards-dashboard {
+    grid-template-columns: 1fr;
+  }
+  .badge-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .eco-points-card .points-value {
+    font-size: 2.8rem;
+  }
+  .badge-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .rewards-showcase {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .eco-actions {
+    flex-direction: column;
+  }
+  .eco-actions .btn {
+    width: 100%;
+  }
+  .badge-item {
+    padding: 1rem 0.3rem;
+  }
+}

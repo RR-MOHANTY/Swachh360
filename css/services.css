@@ -1,0 +1,239 @@
+/* =============================================
+   SWACHH360 - SERVICES.CSS
+   Premium glassmorphism service cards with
+   grid layout, hover animations, and icon styling.
+   ============================================= */
+
+/* ---------- Color Variables (mirrored) ---------- */
+:root {
+  --primary-green: #22C55E;
+  --dark-green:   #15803D;
+  --white:        #FFFFFF;
+  --light-gray:   #F8FAFC;
+  --text-dark:    #1E293B;
+  --text-muted:   #64748B;
+  --shadow-sm:    0 4px 6px rgba(0, 0, 0, 0.04);
+  --shadow-md:    0 10px 25px rgba(0, 0, 0, 0.08);
+  --shadow-lg:    0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* =================== SERVICES SECTION =================== */
+.services {
+  padding: 5rem 0;
+  background: linear-gradient(180deg, var(--white) 0%, var(--light-gray) 100%);
+}
+
+.services .container {
+  max-width: 1200px;
+}
+
+/* ---------- SERVICES GRID ---------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+/* ---------- GLASSMORPHISM SERVICE CARD ---------- */
+.service-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+  overflow: hidden;
+}
+
+/* Soft green tint on hover via pseudo-element */
+.service-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(34,197,94,0.08), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 0;
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-green);
+}
+
+/* ---------- ICON STYLING ---------- */
+.service-card i {
+  position: relative;
+  z-index: 1;
+  font-size: 2.5rem;
+  color: var(--primary-green);
+  background: rgba(34, 197, 94, 0.1);
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover i {
+  background: var(--primary-green);
+  color: var(--white);
+  transform: scale(1.1);
+}
+
+/* ---------- CARD CONTENT ---------- */
+.service-card h3 {
+  position: relative;
+  z-index: 1;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.service-card p {
+  position: relative;
+  z-index: 1;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.8rem;
+}
+
+/* Feature list inside service card */
+.service-card .feature-list {
+  position: relative;
+  z-index: 1;
+  text-align: left;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.service-card .feature-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+.service-card .feature-list li i {
+  font-size: 0.9rem;
+  color: var(--primary-green);
+  background: transparent;
+  width: auto;
+  height: auto;
+  line-height: 1;
+  margin: 0;
+  transition: none;
+}
+
+.service-card .feature-list li i:hover {
+  transform: none;
+  background: transparent;
+}
+
+/* ---------- CTA LINK / BUTTON ---------- */
+.service-card .btn-link {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--dark-green);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.service-card .btn-link i {
+  font-size: 0.8rem;
+  width: auto;
+  height: auto;
+  line-height: 1;
+  background: transparent;
+  color: inherit;
+  margin: 0;
+  transition: transform 0.3s ease;
+}
+
+.service-card .btn-link:hover {
+  color: var(--primary-green);
+}
+
+.service-card .btn-link:hover i {
+  transform: translateX(4px);
+}
+
+.service-card .btn {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- COLOR ACCENT VARIANTS ---------- */
+/* 1. Waste Collection – original green */
+.service-card:nth-child(1) i { color: #22C55E; background: rgba(34,197,94,0.1); }
+.service-card:nth-child(1):hover i { background: #22C55E; color: white; }
+
+/* 2. Recycling – darker green */
+.service-card:nth-child(2) i { color: #15803D; background: rgba(21,128,61,0.1); }
+.service-card:nth-child(2):hover i { background: #15803D; color: white; }
+
+/* 3. Scrap Selling – gold accent */
+.service-card:nth-child(3) i { color: #d97706; background: rgba(217,119,6,0.1); }
+.service-card:nth-child(3):hover i { background: #d97706; color: white; }
+
+/* 4. Cleaning Services – blue accent */
+.service-card:nth-child(4) i { color: #0EA5E9; background: rgba(14,165,233,0.1); }
+.service-card:nth-child(4):hover i { background: #0EA5E9; color: white; }
+
+/* 5. E-Waste Collection – red accent */
+.service-card:nth-child(5) i { color: #EF4444; background: rgba(239,68,68,0.1); }
+.service-card:nth-child(5):hover i { background: #EF4444; color: white; }
+
+/* 6. Rewards – purple accent */
+.service-card:nth-child(6) i { color: #8B5CF6; background: rgba(139,92,246,0.1); }
+.service-card:nth-child(6):hover i { background: #8B5CF6; color: white; }
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .service-card {
+    padding: 2rem 1.5rem;
+  }
+  .service-card i {
+    font-size: 2rem;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+  }
+  .service-card h3 {
+    font-size: 1.2rem;
+  }
+}
+
+/* Tablet: 2 columns */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

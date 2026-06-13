@@ -1,0 +1,244 @@
+/* =============================================
+   SWACHH360 - RESPONSIVE.CSS
+   Global responsive adjustments for all sections
+   across Desktop, Laptop, Tablet & Mobile.
+   Breakpoints: 1200px, 992px, 768px, 576px
+   ============================================= */
+
+/* ---------- 1200px (Large Desktop down to Laptop) ---------- */
+@media screen and (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+    padding: 0 1.5rem;
+  }
+
+  .hero-content h1 {
+    font-size: 3.4rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .rewards-showcase {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- 992px (Laptop / Small Desktop) ---------- */
+@media screen and (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    min-height: auto;
+    padding: 120px 0 60px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    padding: 1rem 2rem;
+  }
+
+  .hero-image {
+    order: -1;
+    margin-bottom: 1rem;
+  }
+
+  .hero-image img {
+    max-width: 70%;
+  }
+
+  .nav-menu {
+    gap: 1rem;
+  }
+
+  .nav-actions .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .locator-wrapper {
+    flex-direction: column;
+  }
+
+  .rewards-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- 768px (Tablet) ---------- */
+@media screen and (max-width: 768px) {
+  .container {
+    max-width: 540px;
+    padding: 0 1rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-content p {
+    font-size: 1.1rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero .btn {
+    padding: 0.7rem 1.8rem;
+  }
+
+  .stats .container {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  .stat-item {
+    flex: 1 1 40%;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rewards-showcase {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .locator-map {
+    min-height: 250px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-col h4::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .newsletter-form input[type="email"] {
+    width: 100%;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+  }
+
+  /* stack grid utilities globally */
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 1.2rem;
+  }
+}
+
+/* ---------- 576px (Mobile Large) ---------- */
+@media screen and (max-width: 576px) {
+  .container {
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .hero .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .stats .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .stat-item {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .center-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .leaderboard-table th,
+  .leaderboard-table td {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.2rem;
+  }
+
+  .badge-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+  }
+}
